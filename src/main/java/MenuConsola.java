@@ -11,7 +11,6 @@ public class MenuConsola {
         this.scanner = new Scanner(System.in);
     }
 
-    // Método para mostrar el menú principal
     public void mostrarMenuPrincipal() {
         while (true) {
             System.out.println("\n--- Sistema de Inscripción de Asignaturas Electivas (SIAE) ---");
@@ -37,7 +36,6 @@ public class MenuConsola {
         }
     }
 
-    // Lógica para el inicio de sesión del estudiante
     private void loginEstudiante() {
         System.out.print("Ingrese su RUT (sin puntos ni guión): ");
         String rut = scanner.nextLine();
@@ -54,7 +52,6 @@ public class MenuConsola {
         }
     }
 
-    // Menú para estudiantes
     private void menuEstudiante() {
         while (true) {
             System.out.println("\n--- Menú de Estudiante ---");
@@ -95,7 +92,6 @@ public class MenuConsola {
         }
     }
 
-    // Lógica para inscribir una asignatura
     private void inscribirAsignatura(Estudiante estudiante) {
         if (estudiante.getAsignaturasInscritas().size() >= 3) {
             System.out.println("No puedes inscribir más de 3 asignaturas.");
@@ -110,7 +106,6 @@ public class MenuConsola {
         System.out.println(resultado);
     }
 
-    // Lógica para el inicio de sesión del administrador
     private void loginAdministrador() {
         System.out.print("Ingrese el nombre de usuario de administrador: ");
         String user = scanner.nextLine();
@@ -125,7 +120,6 @@ public class MenuConsola {
         }
     }
 
-    // Menú para administradores
     private void menuAdministrador() {
         while (true) {
             System.out.println("\n--- Menú de Administrador ---");

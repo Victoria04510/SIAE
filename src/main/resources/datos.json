@@ -5,8 +5,9 @@
       "nombre": "nn1",
       "password": "pass",
       "asignaturasInscritas": [
-        "HUM505",
-        "ART101"
+        "ART101",
+        "HUM202",
+        "CIE303"
       ]
     },
     {
@@ -30,7 +31,7 @@
       "nombre": "Filosofia y Etica",
       "seccion": "HUMANISTA",
       "cuposMaximos": 45,
-      "cuposDisponibles": 45,
+      "cuposDisponibles": 44,
       "estudiantesInscritos": []
     },
     {
@@ -38,7 +39,7 @@
       "nombre": "Biologia Avanzada",
       "seccion": "MATEMATICO_CIENTIFICO",
       "cuposMaximos": 45,
-      "cuposDisponibles": 45,
+      "cuposDisponibles": 44,
       "estudiantesInscritos": []
     },
     {
@@ -54,7 +55,7 @@
       "nombre": "Literatura Universal",
       "seccion": "HUMANISTA",
       "cuposMaximos": 45,
-      "cuposDisponibles": 44,
+      "cuposDisponibles": 45,
       "estudiantesInscritos": []
     },
     {
